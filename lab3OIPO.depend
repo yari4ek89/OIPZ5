@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1763997194 source:d:\Ñ++\lab3oipo\lab3oipo\functions.cpp
+	"functions.h"
+	<stdexcept>
+	<cmath>
+
+1763997304 d:\Ñ++\lab3oipo\lab3oipo\functions.h
+
+1763997248 source:d:\Ñ++\lab3oipo\lab3oipo\tests.cpp
+	<cassert>
+	<iostream>
+	"functions.h"
+
+1763997257 source:d:\Ñ++\lab3oipo\lab3oipo\main.cpp
+	<iostream>
+	<fstream>
+	"functions.h"
+
